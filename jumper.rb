@@ -5,21 +5,21 @@
 class Jumper < Formula
   desc "A bookmark manager for your shell directories"
   homepage "https://github.com/AmrSaber/jumper"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.0/jumper_0.7.0_Darwin_x86_64.tar.gz"
-      sha256 "98872169b3f697a47c318d623ff618603cdd27bddac06f4aaa8bc14b12ae246c"
+      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.1/jumper_0.7.1_Darwin_x86_64.tar.gz"
+      sha256 "93798bbdc92e6ab873c11526482dc7d2d15e27b62561f43c0fc7d5ea6a70496e"
 
       define_method(:install) do
         bin.install "jumper"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.0/jumper_0.7.0_Darwin_arm64.tar.gz"
-      sha256 "3f6a11be71478e5aa3096ad7365865e798c37e5b444320b08110a21f075bce79"
+      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.1/jumper_0.7.1_Darwin_arm64.tar.gz"
+      sha256 "b12673eaa68286956be437253a3fd7f0c5f4d5452ba7bb15c2048a036116271b"
 
       define_method(:install) do
         bin.install "jumper"
@@ -29,15 +29,15 @@ class Jumper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.0/jumper_0.7.0_Linux_x86_64.tar.gz"
-      sha256 "9788715ad2c77d7eddb00266631fd22c84c3aee211ff6c724712d3cb164c5928"
+      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.1/jumper_0.7.1_Linux_x86_64.tar.gz"
+      sha256 "70f23ccbc67befd1169811db18ee319679625423fd4110c05365eb828a8ee63e"
       define_method(:install) do
         bin.install "jumper"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.0/jumper_0.7.0_Linux_arm64.tar.gz"
-      sha256 "b0c448eed49bdea6212307f6a38558b26c908179d88e5dd58cb54bbe30f9e55f"
+      url "https://github.com/AmrSaber/jumper/releases/download/v0.7.1/jumper_0.7.1_Linux_arm64.tar.gz"
+      sha256 "1f6663580c2da6dd410992a476f40d65c2040889707188430b4aad7152def755"
       define_method(:install) do
         bin.install "jumper"
       end
